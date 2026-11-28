@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GHAISettings"><![CDATA[{
+  "automaticallyGenerateSummary": false
+}]]></component>
+  <component name="NodePackageJsonFileManager">
+    <packageJsonPaths />
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" project-jdk-name="graalvm-ce-25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+  <component name="SbtLocalSettings">
+    <option name="projectSyncType">
+      <map>
+        <entry key="$PROJECT_DIR$/../../../../akka/akka" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../akka/akka-in-action" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../akka/akka-in-action/chapter-up-and-running" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../docker/testcontainers-scala" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../kafka/hashtag-sentiments" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../kafka/scala-xml-converter" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../kafka/sns-incoming-operator-messages-converter" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../kafka/sns-knitware-converter" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../kafka/sns-modify-enricher" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../kafka/sns-xmlJsonConverter" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../../../kafka/sns2-system-tests" value="PREVIEW" />
+        <entry key="$USER_HOME$/bucket/Code/kafka/sns2-system-tests" value="PREVIEW" />
+      </map>
+    </option>
+  </component>
+  <component name="ScalaSbtSettings">
+    <option name="customVMPath" />
+  </component>
+</project>
